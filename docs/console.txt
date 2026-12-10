@@ -1,0 +1,12 @@
+# Cuplikan Console (Chrome, http://localhost:8014)
+
+## index.html — muat normal: tidak ada error/warning.
+
+## index.html — klik 'Uji error 404'
+GET http://localhost:8014/data/tidak-ada.json 404 (File not found)
+[status #status-galeri] data-state="error" role="alert" aria-live="assertive"
+Gagal memuat data: HTTP 404 File not found. Periksa koneksi lalu coba lagi.
+
+## jquery-legacy.html
+jQuery versi: 3.7.1
+6 produk berhasil dimuat (jQuery).
