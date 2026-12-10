@@ -2,7 +2,7 @@
 
 **Mata kuliah:** Pemrograman Web I (INF2511) · Sub-CPMK10.1.1
 **Nama:** Fatkha Yashila Rahimah **NIM:** 60225099 **Kelas:** D
-**Tautan repository:** 
+**Tautan repository:** https://github.com/ftkhys/Tugas_Minggu14_bootstrap
 
 Modul ES6 + Fetch dari Minggu 13 diintegrasikan ke satu halaman Bootstrap 5.
 Konten dasar tetap terbaca tanpa JavaScript, empat state memakai `data-state` dan `aria-live`,
